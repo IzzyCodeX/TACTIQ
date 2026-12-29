@@ -1,15 +1,13 @@
 import { useState } from 'react';
 import './App.css'
 import chessBoard from './assets/Chess-board.png';
+import DiffSelection from './pages/DifficultySelection';
 
 function App() {
-  const [trainingMessage, setTrainingMessage] = useState('');
+  const [currentPage, setCurrentPage] = useState('home');
 
-  function handleStartTraining() {
-    setTrainingMessage('Training is coming soon. Stay ready!');
-  }
 
-  return (
+  return currentPage === 'home' ?(
     <main className="app">
       <header className="navbar">
         <a href="/" className="brand">
@@ -37,15 +35,9 @@ function App() {
           Improve your tactical vision, recognize patterns, and become a more confident chess player.
         </p>
 
-        <button className='primary-button' onClick={handleStartTraining}>
+        <button className='primary-button' onClick={() => setCurrentPage('difficulty')}>
           Start Training <span>→</span>
         </button>
-
-        {trainingMessage && (
-          <p className='training-message' role = "status">
-            {trainingMessage}
-          </p>
-        )}
         </div>
 
         <div className='hero-visual'>
@@ -71,6 +63,8 @@ function App() {
         </div>
       </section>
     </main>
+  ) : (
+    <DiffSelection />
   );
 }
 
