@@ -1,0 +1,37 @@
+.difficulty-page {
+    min-height: 100vh;
+    background-color: #faf9f6;
+    padding: 0 clamp(20px, 4vw, 64px);
+}
+
+.difficulty-content{
+    padding-top: 32px;
+}
+
+.back-button{
+    background: none;
+    border: none;
+    color: #035352;
+    font-size: 0.95rem;
+    cursor: pointer;
+    padding: 0;
+}
+
+.back-button:hover {
+    text-decoration: underline;
+}
+
+.difficulty-intro {
+    margin-top: 48px;
+    text-align: center;
+}
+
+.difficulty-intro h1{
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.difficulty-intro p{
+    color: #666;
+    line-height: 1.6;
+}
