@@ -64,7 +64,7 @@ function App() {
       </section>
     </main>
   ) : (
-    <DiffSelection />
+    <DiffSelection setCurrentPage={setCurrentPage} />
   );
 }
 

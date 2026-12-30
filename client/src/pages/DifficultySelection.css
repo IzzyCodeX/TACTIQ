@@ -35,3 +35,48 @@
     color: #666;
     line-height: 1.6;
 }
+
+.difficulty-options{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 800px;
+    margin: 40px auto 0;
+}
+
+.difficulty-card {
+    background-color: #ffffff;
+    border: 1.5px solid #deded8;
+    border-radius: 12px;
+    padding: 32px 24px;
+    text-align: left;
+    cursor: pointer;
+    color: #30332d;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.difficulty-card:hover {
+    border-color: #035352;
+}
+
+.difficulty-card p{
+    color: #666666;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.difficulty-card.selected{
+    border-color: #035352;
+    background-color: #f0f7f5;
+}
+
+@media (max-width: 600px){
+    .difficulty-options {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .difficulty-card{
+        padding: 24px;
+    }
+}
